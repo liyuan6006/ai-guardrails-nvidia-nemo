@@ -1,0 +1,2 @@
+define flow my security check
+    execute my_security_check
